@@ -1,0 +1,44 @@
+# include <iostream>
+#include <iomanip>
+#include <string>
+using namespace std;
+int main () 
+{
+  float subject1, subject2,subject3, subject4,subject5;
+  cout <<"Enter marks of five subject(out of 100):" <<endl;
+  cout <<"subject1:";
+  cin >>subject1;
+  cout <<"subject2:";
+  cin >>subject2;
+  cout <<"subject3:";
+  cin >> subject3;
+  cout <<"subject4:";
+cin >> subject4;
+cout <<" subject5:" ;
+cin >> subject5;
+ float totalmarks =subject1+subject2+subject3+subject4+subject5;
+ float percentage =(totalmarks/500.0)*100.0;
+ char grade ;
+ if (percentage >=90) {
+   grade ='A';
+ }
+  else if  (percentage >= 80) {
+    grade='B';
+  } else if (percentage >=70) {
+    grade='C';
+  } else if (percentage >=60) { 
+    grade='D'; 
+  } else if (percentage >=50) {
+    grade='E'; 
+  } else {
+    grade ='F';
+  }
+  string passfailstatus =(percentage >=50)? "passed":"failed";
+  cout <<"\n-----Student Report card---"  <<endl;
+  cout <<setw(20)<<left<<"TotalMarks:"<<setw(10)<<right<<totalmarks<<endl;
+  cout <<setw(20)<<left<<"percentage:"<<setw(10)<<right<<fixed<<setprecision(2)<<percentage<<"%"<<endl;
+   cout <<setw (20) <<left <<"Grade:" <<setw(10) <<right <<grade <<endl;
+   cout <<setw(20)<<left<<"status:"<<setw(10)<<right<<passfailstatus<<endl;
+   cout <<"--------------" << endl ;
+   return 0;
+}
